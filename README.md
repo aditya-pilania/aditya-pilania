@@ -1,6 +1,4 @@
-# Hey, I'm Aditya Pilania <p align="left">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="Waving hand" />
-</p>
+# Hey, I'm Aditya Pilania  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="Waving hand" />
 
 
 
