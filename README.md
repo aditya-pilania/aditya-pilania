@@ -147,7 +147,7 @@ A React-based weather application that retrieves weather information using the O
 I'm always interested in connecting with developers, exchanging ideas, learning new technologies, and building meaningful projects.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/aditya-pilania-2402">
+  <a href="https://www.linkedin.com/in/aditya-pilania-24o2">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:adityapilaniaoffic@gmail.com">
