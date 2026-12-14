@@ -58,7 +58,7 @@ I enjoy building digital experiences, experimenting with technologies, and turni
 
 ## 🚀 Featured Projects
 
-### 🏎️ [Ehsaas F1 HUD](https://github.com/aditya-pilania/Ehsaas-F1-HUD)
+### 🏎️ [Ehsaas F1 HUD](https://github.com/aditya-pilania/Ehsaas-F1-HUD-BETA)
 
 A project that turns an Android smartphone into a steering controller and live telemetry dashboard for F1 2020.
 
